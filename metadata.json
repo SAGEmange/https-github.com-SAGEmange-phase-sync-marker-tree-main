@@ -1,0 +1,5 @@
+{
+  "name": "Focus Automation Layer",
+  "description": "An application that uses Gemini's function calling to provide a 'Focus Automation' layer on large text documents. Users can select, pin, slice, and perform actions on specific parts of a document through a chat interface.",
+  "requestFramePermissions": []
+}
